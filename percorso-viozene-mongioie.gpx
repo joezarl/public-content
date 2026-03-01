@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<gpx version="1.1"
+  creator="Alpicuneesi.it GPX TrackAlp Editor v. 4.5"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.topografix.com/GPX/1/1"
+  xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+
+<metadata>
+  <name>01.24 - alpicuneesi.it</name>
+  <desc>Itinerario 01.24</desc>
+  <author><name>Roberto Pockaj - AlpiCuneesi.it</name><link href="https://www.alpicuneesi.it"><text>AlpiCuneesi.it</text></link></author>
+  <copyright author="AlpiCuneesi.it"></copyright>
+  <time>2000-01-01T01:00:00Z</time>
+  <bounds minlat="44.144311157455" minlon="7.7757219989502" maxlat="44.15242163556" maxlon="7.7848744674052"/>
+</metadata>
+
+<wpt lat="44.144324" lon="7.782723">
+  <ele>1242</ele>
+  <time>2000-01-01T00:00:00Z</time>  
+  <name>Viozene</name>
+  <cmt>Viozene</cmt>
+  <desc>Viozene</desc>
+</wpt>
+<wpt lat="44.152120" lon="7.775542">
+  <ele>1550</ele>
+  <time>2000-01-01T00:00:00Z</time>  
+  <name>Rifugio Mongioie</name>
+  <cmt>Rifugio Mongioie</cmt>
+  <desc>Rifugio Mongioie</desc>
+</wpt>
+
+<trk>
+<name>01.24 - alpicuneesi.it</name>
+<trkseg>
+<trkpt lat="44.144384" lon="7.783675"><ele>1242.0</ele><time>2000-01-01T00:00:00Z</time></trkpt>
+<trkpt lat="44.144362" lon="7.783444"><ele>1246.5</ele><time>2000-01-01T00:00:50Z</time></trkpt>
+<trkpt lat="44.144836" lon="7.783256"><ele>1260.0</ele><time>2000-01-01T00:02:50Z</time></trkpt>
+<trkpt lat="44.145191" lon="7.783493"><ele>1268.2</ele><time>2000-01-01T00:04:27Z</time></trkpt>
+<trkpt lat="44.145297" lon="7.783601"><ele>1270.0</ele><time>2000-01-01T00:04:44Z</time></trkpt>
+<trkpt lat="44.145560" lon="7.784222"><ele>1275.9</ele><time>2000-01-01T00:05:51Z</time></trkpt>
+<trkpt lat="44.146045" lon="7.784803"><ele>1280.6</ele><time>2000-01-01T00:07:15Z</time></trkpt>
+<trkpt lat="44.146297" lon="7.784873"><ele>1283.7</ele><time>2000-01-01T00:07:49Z</time></trkpt>
+<trkpt lat="44.146829" lon="7.784598"><ele>1288.3</ele><time>2000-01-01T00:09:03Z</time></trkpt>
+<trkpt lat="44.146905" lon="7.784493"><ele>1289.8</ele><time>2000-01-01T00:09:20Z</time></trkpt>
+<trkpt lat="44.147246" lon="7.784555"><ele>1296.4</ele><time>2000-01-01T00:10:14Z</time></trkpt>
+<trkpt lat="44.147708" lon="7.784350"><ele>1302.8</ele><time>2000-01-01T00:11:30Z</time></trkpt>
+<trkpt lat="44.148210" lon="7.784380"><ele>1308.5</ele><time>2000-01-01T00:12:50Z</time></trkpt>
+<trkpt lat="44.148526" lon="7.784226"><ele>1313.6</ele><time>2000-01-01T00:13:42Z</time></trkpt>
+<trkpt lat="44.148646" lon="7.784172"><ele>1316.4</ele><time>2000-01-01T00:14:11Z</time></trkpt>
+<trkpt lat="44.149075" lon="7.783783"><ele>1328.0</ele><time>2000-01-01T00:16:17Z</time></trkpt>
+<trkpt lat="44.149332" lon="7.783348"><ele>1338.0</ele><time>2000-01-01T00:17:53Z</time></trkpt>
+<trkpt lat="44.149905" lon="7.783012"><ele>1354.4</ele><time>2000-01-01T00:20:23Z</time></trkpt>
+<trkpt lat="44.149801" lon="7.782750"><ele>1358.8</ele><time>2000-01-01T00:21:22Z</time></trkpt>
+<trkpt lat="44.149440" lon="7.782405"><ele>1369.2</ele><time>2000-01-01T00:23:07Z</time></trkpt>
+<trkpt lat="44.149430" lon="7.782292"><ele>1371.1</ele><time>2000-01-01T00:23:26Z</time></trkpt>
+<trkpt lat="44.149360" lon="7.781985"><ele>1377.4</ele><time>2000-01-01T00:24:29Z</time></trkpt>
+<trkpt lat="44.149497" lon="7.781436"><ele>1389.4</ele><time>2000-01-01T00:26:30Z</time></trkpt>
+<trkpt lat="44.149997" lon="7.780736"><ele>1408.0</ele><time>2000-01-01T00:29:43Z</time></trkpt>
+<trkpt lat="44.150162" lon="7.780946"><ele>1414.5</ele><time>2000-01-01T00:30:51Z</time></trkpt>
+<trkpt lat="44.150325" lon="7.780755"><ele>1420.3</ele><time>2000-01-01T00:31:51Z</time></trkpt>
+<trkpt lat="44.150435" lon="7.780627"><ele>1423.1</ele><time>2000-01-01T00:32:16Z</time></trkpt>
+<trkpt lat="44.150641" lon="7.780580"><ele>1426.3</ele><time>2000-01-01T00:32:52Z</time></trkpt>
+<trkpt lat="44.150859" lon="7.780637"><ele>1429.1</ele><time>2000-01-01T00:33:30Z</time></trkpt>
+<trkpt lat="44.150918" lon="7.780905"><ele>1433.1</ele><time>2000-01-01T00:34:06Z</time></trkpt>
+<trkpt lat="44.151060" lon="7.780920"><ele>1437.7</ele><time>2000-01-01T00:34:54Z</time></trkpt>
+<trkpt lat="44.151415" lon="7.780670"><ele>1448.7</ele><time>2000-01-01T00:36:53Z</time></trkpt>
+<trkpt lat="44.151828" lon="7.779989"><ele>1466.0</ele><time>2000-01-01T00:40:06Z</time></trkpt>
+<trkpt lat="44.151752" lon="7.779812"><ele>1470.2</ele><time>2000-01-01T00:40:50Z</time></trkpt>
+<trkpt lat="44.151841" lon="7.779486"><ele>1478.2</ele><time>2000-01-01T00:42:07Z</time></trkpt>
+<trkpt lat="44.151783" lon="7.779062"><ele>1489.3</ele><time>2000-01-01T00:43:44Z</time></trkpt>
+<trkpt lat="44.151578" lon="7.779087"><ele>1495.7</ele><time>2000-01-01T00:44:57Z</time></trkpt>
+<trkpt lat="44.151629" lon="7.778901"><ele>1499.3</ele><time>2000-01-01T00:45:40Z</time></trkpt>
+<trkpt lat="44.151909" lon="7.778651"><ele>1509.5</ele><time>2000-01-01T00:47:24Z</time></trkpt>
+<trkpt lat="44.152254" lon="7.778586"><ele>1519.8</ele><time>2000-01-01T00:49:06Z</time></trkpt>
+<trkpt lat="44.152417" lon="7.778524"><ele>1523.4</ele><time>2000-01-01T00:49:32Z</time></trkpt>
+<trkpt lat="44.152336" lon="7.778181"><ele>1527.0</ele><time>2000-01-01T00:50:12Z</time></trkpt>
+<trkpt lat="44.152347" lon="7.777045"><ele>1537.7</ele><time>2000-01-01T00:52:16Z</time></trkpt>
+<trkpt lat="44.152128" lon="7.775722"><ele>1550.0</ele><time>2000-01-01T00:54:46Z</time></trkpt>
+</trkseg>
+</trk>
+
+</gpx>
